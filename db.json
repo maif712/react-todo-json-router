@@ -1,0 +1,13 @@
+{
+  "todos": [
+    {
+      "title": "aabbbbeee",
+      "id": "prinMf4UV3A"
+    },
+    {
+      "title": "hhh",
+      "id": "hRs-L6t2Y3M"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
